@@ -1,3 +1,4 @@
+⚡ Engineered by Kiliandiama | The Diama Protocol [10/10] | All rights reserved.
 # OmniInferenceEngineV15
 | Method / Model                        | Mean Score | Std Dev | Exploration       | Complexity | Stability | Notes |
 |---------------------------------------|------------|---------|-----------------|------------|-----------|-------|
